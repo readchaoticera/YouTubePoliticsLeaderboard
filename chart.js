@@ -1,8 +1,8 @@
-/* Chaotic Era — political-YouTube charts (current quarter: Q3 2026).
-   Three lean-colored, interactive charts driven by data/channels-q3.json + data/lean.json:
+/* Chaotic Era — political-YouTube charts (current quarter: Q4 2026).
+   Three lean-colored, interactive charts driven by data/channels-q4.json + data/lean.json:
      1. Total subscribers    -> packed-bubble chart (D3 force layout)
-     2. Q3 subscriber growth -> horizontal row chart (top N)
-     3. Q3 video views       -> horizontal row chart (top N)
+     2. Q4 subscriber growth -> horizontal row chart (top N)
+     3. Q4 video views       -> horizontal row chart (top N)
    Color encodes partisan lean (blue = Left … red = Right). */
 (() => {
   "use strict";
@@ -59,7 +59,7 @@
   }
 
   async function build() {
-    const [doc, leanDoc] = await Promise.all([getJSON("data/channels-q3.json"), getJSON("data/lean.json")]);
+    const [doc, leanDoc] = await Promise.all([getJSON("data/channels-q4.json"), getJSON("data/lean.json")]);
     if (!doc || !Array.isArray(doc.channels)) return;
 
     const leans = {};

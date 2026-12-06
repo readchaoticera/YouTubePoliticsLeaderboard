@@ -7,6 +7,7 @@
   const LEAN_URL = "data/lean.json";
   // Quarters, newest first. `short` labels the columns; `label` labels the tab.
   const QUARTERS = {
+    q4: { url: "data/channels-q4.json", short: "Q4", label: "Q4 2026", asOf: "December 31st, 2026" },
     q3: { url: "data/channels-q3.json", short: "Q3", label: "Q3 2026", asOf: "September 30th, 2026" },
     q2: { url: "data/channels-q2.json", short: "Q2", label: "Q2 2026", asOf: "Jul 1, 2026" },
     q1: { url: "data/channels-q1.json", short: "Q1", label: "Q1 2026", asOf: "Apr 1, 2026" },
@@ -23,7 +24,7 @@
   const LEAN_ORDER = { left: 0, "left-adjacent": 1, "right-adjacent": 2, right: 3, unrated: 4 };
 
   const state = {
-    quarter: "q3",
+    quarter: "q4",
     data: {}, // quarter key -> enriched rows
     docs: {}, // quarter key -> parsed doc
     leans: {}, // normalized name -> lean key
