@@ -600,3 +600,39 @@ tbody tr:hover { background: #f4f9ff; }
   .sumrow-total { min-width: 50px; font-size: 0.76rem; }
   .table-wrap { max-height: none; overflow-y: visible; }
 }
+
+/* ---- Growth Trajectories (interactive multi-line chart) ---- */
+.trajectory-section { margin-top: 28px; }
+.traj-controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 6px 0 12px;
+}
+.traj-controls .search { max-width: 340px; flex: 1 1 220px; }
+.traj-leans { display: flex; flex-wrap: wrap; gap: 6px; }
+.traj-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--sans); font-size: 0.8rem; color: var(--ink);
+  padding: 5px 11px; border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--paper-card); cursor: pointer; transition: opacity .12s, background .12s;
+}
+.traj-chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.traj-chip:hover { background: var(--accent-soft); }
+.traj-chip.off { opacity: .4; text-decoration: line-through; }
+.trajectory-chart { width: 100%; }
+.trajectory-chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.traj-line { transition: opacity .12s ease, stroke-width .12s ease; }
+.traj-hit path { cursor: pointer; }
+.traj-axis { font-family: var(--sans); font-size: 0.72rem; fill: var(--ink-soft); }
+.traj-endlabel {
+  font-family: var(--sans); font-size: 0.72rem; font-weight: 600;
+  paint-order: stroke; stroke: var(--paper-card); stroke-width: 3px; stroke-linejoin: round;
+}
+.traj-tip {
+  position: fixed; z-index: 60; pointer-events: none; min-width: 148px;
+  background: #0f1720; color: #fff; border-radius: 9px; padding: 9px 11px;
+  font-family: var(--sans); font-size: 0.76rem; line-height: 1.35;
+  box-shadow: 0 8px 28px rgba(13, 17, 23, 0.32);
+}
+.traj-tip .tt-name { font-weight: 700; font-size: 0.82rem; }
+.traj-tip .tt-lean { opacity: .65; font-size: 0.68rem; margin-bottom: 7px; }
+.traj-tip .tt-row { display: flex; justify-content: space-between; gap: 18px; }
+.traj-tip .tt-row span { opacity: .75; }

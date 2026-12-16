@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=63b55198" />
+    <link rel="stylesheet" href="styles.css?v=acf017e7" />
   </head>
   <body>
     <header class="masthead">
@@ -141,6 +141,24 @@
         <p id="empty" class="empty" hidden>No channels match your filter.</p>
       </div>
 
+      <section class="chart-section trajectory-section" aria-label="Growth trajectories">
+        <div class="chart-block">
+          <div class="chart-head">
+            <h2 class="chart-title">Growth Trajectories</h2>
+            <span class="chart-sub">Every channel's total subscribers by quarter · search or hover a line to trace it</span>
+          </div>
+          <div class="traj-controls">
+            <input id="traj-search" class="search" type="search" placeholder="Search a channel to highlight…" aria-label="Search trajectories" />
+            <div id="traj-leans" class="traj-leans" aria-label="Toggle leans"></div>
+          </div>
+          <div id="trajectory-chart" class="trajectory-chart"></div>
+          <p class="chart-note">
+            Each line is one channel's <strong>total subscribers</strong> (log scale) at the end of each quarter in 2026, colored by lean.
+            Channels appear from the quarter they first reached 100,000 subscribers. Search a name or hover a line to trace it; click a lean to toggle it.
+          </p>
+        </div>
+      </section>
+
       <section class="methodology">
         <h2>About this leaderboard</h2>
         <ul>
@@ -195,6 +213,8 @@
       </section>
     </main>
 
+    <div id="traj-tip" class="traj-tip" hidden></div>
+
     <footer class="site-footer">
       <p>
         Built by <a href="https://chaoticera.news" target="_blank" rel="noopener">Chaotic Era</a> ·
@@ -205,5 +225,6 @@
     <script src="app.js?v=68ddae22"></script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
     <script src="chart.js?v=50cae25e"></script>
+    <script src="trajectory.js?v=e6e4cd11"></script>
   </body>
 </html>
