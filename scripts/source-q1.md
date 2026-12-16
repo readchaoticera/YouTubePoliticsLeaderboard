@@ -225,7 +225,6 @@ Black Conservative Perspective | 991000 | 10000 | 62000000
 John Doyle | 361000 | 10000 | 4200000
 Pop & Politics | 215000 | 10000 | 3500000
 Ruthless Podcast | 185000 | 10000 | 3500000
-The Daily Wire | 164000 | 10000 | 4500000
 Pro-Democracy News | 671000 | 9000 | 22000000
 Angry Patriot 1776 | 385000 | 9000 | 31000000
 GenericArtDad | 335000 | 9000 | 10000000

@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=acf017e7" />
+    <link rel="stylesheet" href="styles.css?v=405d034d" />
   </head>
   <body>
     <header class="masthead">
@@ -145,16 +145,25 @@
         <div class="chart-block">
           <div class="chart-head">
             <h2 class="chart-title">Growth Trajectories</h2>
-            <span class="chart-sub">Every channel's total subscribers by quarter · search or hover a line to trace it</span>
+            <span class="chart-sub">Every channel by quarter · toggle total vs indexed growth and log vs linear · search or hover to trace one</span>
           </div>
           <div class="traj-controls">
             <input id="traj-search" class="search" type="search" placeholder="Search a channel to highlight…" aria-label="Search trajectories" />
+            <div class="traj-seg" id="traj-metric" role="group" aria-label="Metric">
+              <button type="button" data-metric="total" class="is-active">Total subscribers</button>
+              <button type="button" data-metric="indexed">Indexed growth</button>
+            </div>
+            <div class="traj-seg" id="traj-scale" role="group" aria-label="Scale">
+              <button type="button" data-scale="log" class="is-active">Log</button>
+              <button type="button" data-scale="linear">Linear</button>
+            </div>
             <div id="traj-leans" class="traj-leans" aria-label="Toggle leans"></div>
           </div>
           <div id="trajectory-chart" class="trajectory-chart"></div>
           <p class="chart-note">
-            Each line is one channel's <strong>total subscribers</strong> (log scale) at the end of each quarter in 2026, colored by lean.
-            Channels appear from the quarter they first reached 100,000 subscribers. Search a name or hover a line to trace it; click a lean to toggle it.
+            Each line is one channel across the quarters of 2026, colored by lean. <strong>Total subscribers</strong> plots the raw count;
+            <strong>Indexed growth</strong> sets each channel to 100 at its first quarter so lines fan out by growth rate. Switch between
+            log and linear scales. Channels appear from the quarter they first reached 100,000 subscribers. Search a name or hover a line to trace it.
           </p>
         </div>
       </section>
@@ -225,6 +234,6 @@
     <script src="app.js?v=68ddae22"></script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
     <script src="chart.js?v=50cae25e"></script>
-    <script src="trajectory.js?v=e6e4cd11"></script>
+    <script src="trajectory.js?v=d1cf2ec3"></script>
   </body>
 </html>
