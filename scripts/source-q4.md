@@ -1,29 +1,29 @@
 Channel | Total Subscribers | Q4 Subscriber Growth | Q4 Video Views
-Joe Rogan | 21M | 100K | 136M
-Fox News | 16M | 100K | 1B
-The Daily Show | 14M | 200K | 696M
-Vox | 13M | -- | 34M
-MS NOW | 10M | 110K | 1.2B
-Tyler Oliveira | 9.8M | 140K | 80M
-VICE News | 9.3M | -- | 22M
-Jordan B Peterson | 8.9M | -- | 20M
+Joe Rogan | 21200000 | 100K | 136M
+Fox News | 15600000 | 100K | 1B
+The Daily Show | 14200000 | 200K | 696M
+Vox | 12700000 | -- | 34M
+MS NOW | 10100000 | 110K | 1.2B
+Tyler Oliveira | 9810000 | 140K | 80M
+VICE News | 9300000 | -- | 22M
+Jordan B Peterson | 8850000 | -- | 20M
 NELK | 8.4M | -20K | 17M
-JRE Clips | 8.3M | -10K | 63M
-Johnny Harris | 8M | 80K | 23M
-Turning Point USA | 8M | 270K | 48M
-Valuetainment | 7.2M | 10K | 91M
-Ben Shapiro | 6.9M | -30K | 85M
-The Young Turks | 6.8M | 60K | 139M
-Shawn Ryan Show | 6.7M | 200K | 461M
-Philip DeFranco | 6.7M | 50K | 66M
-Russell Brand | 6.6M | -40K | 34M
-MeidasTouch | 6.5M | 50K | 724M
-Benny Johnson | 6.1M | -- | 303M
-Candace Owens | 6.1M | -20K | 78M
-Breakfast Club Power 105.1 FM | 6M | -- | 46M
-Charlie Kirk | 6M | 120K | 28M
-StevenCrowder | 5.9M | 10K | 41M
-Tucker Carlson | 5.8M | 70K | 177M
+JRE Clips | 8320000 | -10K | 63M
+Johnny Harris | 8040000 | 80K | 23M
+Turning Point USA | 7970000 | 270K | 48M
+Valuetainment | 7160000 | 10K | 91M
+Ben Shapiro | 6940000 | -30K | 85M
+The Young Turks | 6780000 | 60K | 139M
+Shawn Ryan Show | 6740000 | 200K | 461M
+Philip DeFranco | 6690000 | 50K | 66M
+Russell Brand | 6590000 | -40K | 34M
+MeidasTouch | 6520000 | 50K | 724M
+Benny Johnson | 6100000 | -- | 303M
+Candace Owens | 6060000 | -20K | 78M
+Breakfast Club Power 105.1 FM | 6040000 | -- | 46M
+Charlie Kirk | 6020000 | 120K | 28M
+StevenCrowder | 5920000 | 10K | 41M
+Tucker Carlson | 5830000 | 70K | 177M
 Brian Tyler Cohen | 5.4M | 100K | 284M
 NowThis Impact | 5.3M | 90K | 261M
 Lex Fridman | 5.1M | 30K | 19M
