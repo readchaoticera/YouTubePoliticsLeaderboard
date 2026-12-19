@@ -2,7 +2,7 @@
   "title": "The Biggest Political YouTube Channels",
   "quarter": "Q4 2026",
   "asOf": "December 19th, 2026",
-  "generatedAt": "2026-12-19T16:12:53.345Z",
+  "generatedAt": "2026-12-19T16:15:51.953Z",
   "count": 467,
   "channels": [
     {
@@ -40,7 +40,7 @@
     {
       "channel": "MS NOW",
       "subscribers": 10100000,
-      "growth": 110000,
+      "growth": 100000,
       "views": 1200000000,
       "url": "https://www.youtube.com/results?search_query=MS%20NOW",
       "hasRealUrl": false
@@ -48,7 +48,7 @@
     {
       "channel": "Tyler Oliveira",
       "subscribers": 9810000,
-      "growth": 140000,
+      "growth": 70000,
       "views": 80000000,
       "url": "https://www.youtube.com/results?search_query=Tyler%20Oliveira",
       "hasRealUrl": false
@@ -80,7 +80,7 @@
     {
       "channel": "JRE Clips",
       "subscribers": 8320000,
-      "growth": -10000,
+      "growth": 0,
       "views": 63000000,
       "url": "https://www.youtube.com/results?search_query=JRE%20Clips",
       "hasRealUrl": false
@@ -88,7 +88,7 @@
     {
       "channel": "Johnny Harris",
       "subscribers": 8040000,
-      "growth": 80000,
+      "growth": 70000,
       "views": 23000000,
       "url": "https://www.youtube.com/results?search_query=Johnny%20Harris",
       "hasRealUrl": false

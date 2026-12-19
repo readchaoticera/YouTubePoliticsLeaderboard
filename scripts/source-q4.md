@@ -1,15 +1,15 @@
 Channel | Total Subscribers | Q4 Subscriber Growth | Q4 Video Views
-Joe Rogan | 21200000 | 100K | 136M
-Fox News | 15600000 | 100K | 1B
-The Daily Show | 14200000 | 200K | 696M
-Vox | 12700000 | -- | 34M
-MS NOW | 10100000 | 110K | 1.2B
-Tyler Oliveira | 9810000 | 140K | 80M
-VICE News | 9300000 | -- | 22M
-Jordan B Peterson | 8850000 | -- | 20M
+Joe Rogan | 21200000 | 100000 | 136M
+Fox News | 15600000 | 100000 | 1B
+The Daily Show | 14200000 | 200000 | 696M
+Vox | 12700000 | 0 | 34M
+MS NOW | 10100000 | 100000 | 1.2B
+Tyler Oliveira | 9810000 | 70000 | 80M
+VICE News | 9300000 | 0 | 22M
+Jordan B Peterson | 8850000 | 0 | 20M
 NELK | 8.4M | -20K | 17M
-JRE Clips | 8320000 | -10K | 63M
-Johnny Harris | 8040000 | 80K | 23M
+JRE Clips | 8320000 | 0 | 63M
+Johnny Harris | 8040000 | 70000 | 23M
 Turning Point USA | 7970000 | 270K | 48M
 Valuetainment | 7160000 | 10K | 91M
 Ben Shapiro | 6940000 | -30K | 85M
