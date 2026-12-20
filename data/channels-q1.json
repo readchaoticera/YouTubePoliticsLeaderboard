@@ -2,8 +2,8 @@
   "title": "The Biggest Political YouTube Channels",
   "quarter": "Q1 2026",
   "asOf": "Apr 1, 2026",
-  "generatedAt": "2026-12-19T16:15:51.936Z",
-  "count": 312,
+  "generatedAt": "2026-12-20T15:11:32.792Z",
+  "count": 311,
   "channels": [
     {
       "channel": "Turning Point USA",
@@ -380,14 +380,6 @@
       "views": 40000000,
       "url": "https://www.youtube.com/results?search_query=Pod%20Save%20America",
       "hasRealUrl": false
-    },
-    {
-      "channel": "Theo Von",
-      "subscribers": 4500000,
-      "growth": 100000,
-      "views": 53000000,
-      "url": "https://www.youtube.com/@TheoVon",
-      "hasRealUrl": true
     },
     {
       "channel": "Megyn Kelly",

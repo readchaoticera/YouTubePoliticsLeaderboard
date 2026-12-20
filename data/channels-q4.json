@@ -2,8 +2,8 @@
   "title": "The Biggest Political YouTube Channels",
   "quarter": "Q4 2026",
   "asOf": "December 19th, 2026",
-  "generatedAt": "2026-12-19T16:15:51.953Z",
-  "count": 467,
+  "generatedAt": "2026-12-20T15:11:32.812Z",
+  "count": 465,
   "channels": [
     {
       "channel": "Joe Rogan",
@@ -246,14 +246,6 @@
       "hasRealUrl": false
     },
     {
-      "channel": "Theo Von",
-      "subscribers": 4900000,
-      "growth": 120000,
-      "views": 76000000,
-      "url": "https://www.youtube.com/@TheoVon",
-      "hasRealUrl": true
-    },
-    {
       "channel": "IMPAULSIVE",
       "subscribers": 4800000,
       "growth": -10000,
@@ -308,14 +300,6 @@
       "views": 107000000,
       "url": "https://www.youtube.com/@TheOfficerTatum",
       "hasRealUrl": true
-    },
-    {
-      "channel": "Tommy G",
-      "subscribers": 3900000,
-      "growth": 130000,
-      "views": 78000000,
-      "url": "https://www.youtube.com/results?search_query=Tommy%20G",
-      "hasRealUrl": false
     },
     {
       "channel": "Channel 5 with Andrew Callaghan",
